@@ -189,3 +189,27 @@ export const ABOUT_CHIPS = [
   { label: 'Puzzle quizzes' },
   { label: 'New cities' },
 ]
+
+// Certifications. `href` points at the public credential page (verifiable ones
+// get a "Verify ↗" link + hover). `year` omitted where no issue date is on hand.
+export const CERTIFICATIONS = [
+  {
+    name: 'Claude Certified Architect – Professional',
+    issuer: 'Anthropic',
+    href: 'https://www.credly.com/badges/cd75aad9-672f-4b29-bc4d-45313d84ce81/public_url',
+  },
+  {
+    name: 'Claude Certified Developer – Professional',
+    issuer: 'Anthropic',
+    href: 'https://www.credly.com/badges/6578ed9a-1331-404d-8e2a-f3d3be82012f/public_url',
+  },
+  {
+    name: 'OpenAI API Deployment Practitioner',
+    issuer: 'OpenAI',
+    href: 'https://oaipartnernetwork.credential.net/49c6e98a-a11f-42a9-9e0b-8ed31a661a13#acc.2QUk4Byc',
+  },
+  { name: 'Advanced Prompt Engineering', issuer: 'Learn Prompting', year: '2025' },
+  { name: 'Introduction to Prompt Engineering', issuer: 'Learn Prompting', year: '2025' },
+  { name: 'Huawei Certified Network Associate', issuer: 'Huawei', year: '2018' },
+  { name: 'Google Digital Skills for Africa', issuer: 'Google', year: '2018' },
+]

@@ -8,6 +8,7 @@ import Ventures from '@/components/site/Ventures'
 import Featured from '@/components/site/Featured'
 import RecentWork from '@/components/site/RecentWork'
 import Timeline from '@/components/site/Timeline'
+import Certifications from '@/components/site/Certifications'
 import Writing from '@/components/site/Writing'
 import About from '@/components/site/About'
 import Contact from '@/components/site/Contact'
@@ -55,6 +56,7 @@ export default function Home() {
         <Featured />
         <RecentWork />
         <Timeline />
+        <Certifications />
         <Writing />
         <About />
         <Contact />
